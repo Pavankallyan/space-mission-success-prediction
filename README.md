@@ -38,8 +38,9 @@ jupyter notebook Codes/Space_Mission_Success_Prediction.ipynb
 
 ## Tests and CI
 The reusable training pipeline in `src/pipeline.py` is covered by pytest
-unit tests in `tests/` (11 tests, synthetic data mirroring the modeling CSV
-schema). GitHub Actions (`.github/workflows/ci.yml`) byte-compiles the sources
+unit tests in `tests/` (23 tests: synthetic data mirroring the modeling CSV
+schema, plus contract tests pinning the committed dataset's shape, target
+balance, missing values, and encoded categories). GitHub Actions (`.github/workflows/ci.yml`) byte-compiles the sources
 and runs the test suite on every push and pull request to `main`:
 
 ```bash

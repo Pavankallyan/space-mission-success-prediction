@@ -17,6 +17,6 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
       - name: Byte-compile sources
-        run: python -m py_compile src/pipeline.py tests/test_pipeline.py
+        run: python -m py_compile src/pipeline.py tests/test_pipeline.py tests/test_dataset.py
       - name: Run tests
         run: python -m pytest -q
